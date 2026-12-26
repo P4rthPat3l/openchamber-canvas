@@ -4,3 +4,5 @@ opencode.json
 opencode.json.openchamber.backup
 *.log
 .DS_Store
+
+.idea
